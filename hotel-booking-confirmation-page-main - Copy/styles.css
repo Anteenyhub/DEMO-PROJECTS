@@ -1,0 +1,450 @@
+
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  
+
+    @font-face{
+      src:url("assets/fonts/dm-mono/DMMono-Regular.ttf");
+      font-family:"DMMono-Regular";
+    }
+
+    @font-face{
+      src:url("assets/fonts/dm-mono/DMMono-Medium.ttf");
+      font-family:"DMMono-Medium";
+    }
+
+    @font-face{
+      src:url("assets/fonts/dm-sans/DMSans-VariableFont_opsz\,wght.ttf");
+      font-family:"DM-sans";
+    }
+
+    @font-face{
+      src:url("assets/fonts/fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf");
+      font-family:"fraunces";
+    }
+
+    @font-face{
+      src:url(assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT\,WONK\,opsz\,wght.ttf);
+      font-family: "fraunces-italics";
+    }
+
+    body{
+      margin:0;
+      padding:80px;
+      padding: 40px;
+      background:linear-gradient(hsl(36, 22%, 86%), hsl(230, 49%, 56%));
+      background-size:cover;
+    }
+
+    .container{
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        }
+
+    main{
+      width:1440px;
+      margin:0 auto;
+      background: hsl(35, 60%, 96%);
+      padding:5px;
+      
+    }
+
+    #main-box{
+      border-left:solid 1px hsl(36, 22%, 86%);
+      width:1100px;
+      padding:10px;
+      margin-top:20px;
+    }
+
+
+    #sidebar{
+      width: 25%;
+      margin-top:-50px;
+    }
+
+    #sidebar-nav-box{
+      list-style-type: none;
+      padding:20px;
+      font-size: 1.2rem;
+      height:600px;
+      font-family:DM-sans;
+      margin-top:-15px;
+     
+    }
+
+    #logo{
+      padding: 50px 10px 10px 10px;
+      width:145px;
+      position:relative;
+    }
+
+    .sidebar-item-box{
+      border-radius:10px;
+      margin-bottom: 10px;
+      text-align:start;
+      padding:10px;
+      display:flex;
+      justify-content:start;
+      gap:5px;
+      height:25px;
+      
+    }
+
+    .sidebar-icon-size{
+      position:relative;
+    }
+    .sidebar-item-box:hover{
+       background:white;
+    }
+
+    #weather-box{
+      margin: 40px 20px;
+      border-radius:20px;
+      font-size: 0.8rem;
+      font-weight: lighter;
+      background:hsl(45, 100%, 74%);
+      padding:20px;
+      line-height: 3px;
+      background: image("assets/images/icon-sun.svg");
+      position:relative;
+      overflow:hidden;
+      font-family: DMMono-Regular;
+      height:85px;
+    }
+
+    #sidebar-footer-box{
+      margin:5px 20px 5px 20px;
+      border:none;
+      border-radius:20px;
+      font-size: 1rem;
+      padding:10px 0 0 0;
+      line-height:15px;
+    }
+
+    .circle{
+      border:1px solid hsl(41, 100%, 93%);
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      position:absolute;
+      top:-35px;
+      right:-20px;
+      background-color:hsl(42, 83%, 58%);
+    }
+  
+    .bold{
+      font-weight: 400;   
+      font-size:1rem;   
+      font-family:fraunces;
+    }
+
+    #main-header{
+      position:relative;
+    }
+
+    #main-header-text{
+      font-family: fraunces;
+    }
+
+    .italics{
+      font-family:fraunces-italics;
+      color:hsl(15, 74%, 41%);
+    }
+
+    .buttons{
+      margin-right:10px;
+      display:flex;
+      gap:10px;
+      padding:10px;
+      position:absolute;
+      right:0px;
+      top:-12px;
+      
+    }
+
+    .print-btn{
+      border:solid hsl(33, 17%, 41%) 1px;
+      border-radius: 40px;
+      background: hsl(40, 60%, 98%);
+      font-size:1.3rem;
+      height:45px;
+      padding:0px 20px;
+    }
+
+    .add-cal-btn{
+      border-radius: 40px;
+      background: hsl(60, 11%, 4%);
+      font-size:1.2rem;
+      color:white;
+      height:50px;
+      padding:0px 20px;
+    }
+
+    #booking-card-container{
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      gap:20px;
+      padding:40px;
+    }
+
+     .booking-card-box-receipt{
+      border:solid hsl(40, 60%, 98%) 1.2px;
+      width:400px;
+      height:400px;
+      border-radius:20px;
+      background:hsl(0, 0%, 100%);
+      transform:rotate(-4deg);
+      position:relative;
+      box-shadow: 0px 10px 50px rgb(0, 0, 0, 0.12);
+    }
+
+     .booking-card-box-welcome{
+      border:none;
+      border-radius:20px;
+      width:400px;
+      height:400px;
+      background: hsl(15, 74%, 41%);
+      padding:20px;
+      transform:rotate(3deg);
+      position:relative;
+      left:-20px;
+      box-shadow: 0px 10px 50px rgb(0, 0, 0, 0.12);
+    }
+
+    .booking-card-box-arrival{
+      border:solid 1px;
+      width:400px;
+      border-radius:20px;
+    }
+
+    .booking-card-header-receipt{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap:20px;
+      padding:0 20px;
+      height:100px;
+      line-height: 0.1rem;
+    }
+
+     .booking-card-header-welcome{
+      padding:20px 15px;
+      position:relative;
+      color: hsl(36, 22%, 86%);
+      font-size:0.4rem;
+    }
+
+    .booking-card-header-arrival{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap:20px;
+      padding:10px 15px;
+    }
+
+
+    .booking-card-body{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap:20px;
+      padding:0 15px;
+      margin-top:5px;
+      margin-top:-20px;
+      height:150px;
+     
+      line-height: 0.5rem;
+    }
+
+    .booking-card-body2{
+      padding:0 15px;
+      margin:50px 5px 0px 5px;
+      color: hsl(36, 22%, 86%);
+    }
+
+    .yellow{
+      color: hsl(44, 84%, 75%); 
+    }
+
+    .gap{
+      display:flex;
+      flex-direction:column;
+      gap:100px;
+    }
+
+    .center-align{
+      display:flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      line-height: 0.1rem;
+    }
+
+    .booking-card-footer{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap:30px;
+      padding:20px;
+      margin-top:-70px;
+      margin-right:10px;
+      
+    }
+
+    #barcode{
+      position: relative;
+      right:-20px;
+      top:-20px;
+      width:100px;
+    }
+
+   .booking-card-footer2{
+      margin-top:-50px;
+      gap:10px;
+      padding:10px 15px;
+      color: hsl(36, 22%, 86%);
+      font-size:1rem;
+      line-height: 0.5;
+    }
+
+
+    
+    .booking-card-bottom{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap:20px;
+      padding:10px 15px;
+    }
+
+    #sun{
+      width:50px;
+      position:absolute;
+      right:10px;
+      top:20px;
+    }
+
+    .square-box{
+      border: solid 1px hsl(40, 60%, 98%);
+      padding:30px;
+      border-radius: 20px;
+      padding:20px;
+      text-align: justify;
+      width:380px;
+      background:hsl(0, 0%, 100%)
+    }
+
+    #square-box-head1{
+      display:flex;
+      align-content: center;
+      justify-content: space-between;
+      font-family: DMMono-Regular;
+      font-size: 1.3rem;
+      margin-bottom:10px;
+      color:hsl(15, 69%, 37%);
+    }
+
+    #square-box-head2{
+      display:flex;
+      align-content: center;
+      justify-content: space-between;
+      font-family: DMMono-Regular;
+      font-size: 1.3rem;
+      margin-bottom:10px;
+      color:hsl(230, 49%, 56%);
+    }
+
+    #square-box-head3{
+      display:flex;
+      align-content: center;
+      justify-content: space-between;
+      font-family: DMMono-Regular;
+      font-size: 1.3rem;
+      margin-bottom:10px;
+      color:hsl(340, 48%, 52%)
+    }
+
+
+    #square-box-body{
+      line-height: 5px;
+      margin-top:25px;
+    }
+
+    #square-box-footer{
+      margin-top:40px;
+    }
+
+    .img-border{
+      position: relative;
+      background: hsl(15, 69%, 37%);
+      border-radius: 10px;
+      width:50px;
+      height:50px;
+      margin-top:20px;
+    }
+
+    .img-container{
+      display:flex;
+      gap:10px;
+    }
+
+    img{
+      position: absolute;
+      right:5px;
+      top:5px;
+      width:40px;
+    }
+
+    .note-style{
+      color: hsl(44, 84%, 75%); 
+      font-size: 1.5rem;
+      margin-top:-10px;
+    }
+    
+    .bold{
+      font-weight:800;
+      font-size:1.6rem;
+    }
+
+    .bold-margaux{
+      font-weight:800;
+      font-size:2rem;
+      font-family: fraunces-italics;
+      margin-top:-10px;
+    }
+
+    .semi-bold{
+      font-weight:800;
+      font-size:1.4rem;
+    }
+
+    .light-bold{
+      font-weight:600;
+    }
+
+    #main-footer{
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      gap:20px;
+      padding:40px 30px;
+    }
+
+    .flexbox{
+      display:flex;
+      align-content: start;
+      justify-content: space-around;
+      padding:0;
+      border-radius:8px;
+      gap:80px;
+      background: hsl(30, 24%, 93%);
+      margin:10px 5px;
+      font-size:0.7rem;
+    }
+
+
+
+
+

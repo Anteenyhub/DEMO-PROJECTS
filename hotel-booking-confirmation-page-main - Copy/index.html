@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+  <link rel="stylesheet" href="styles.css"> 
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+
+
+<body>
+
+  <main class="container"> 
+
+  <!-- Sidebar starts -->
+  <div id="sidebar"> 
+  <!-- Maison Soleil -->
+  <img id="logo" src="./assets/images/logo.svg" alt="Maison Soleil logo">
+    
+  <hr style="border:solid 1px hsl(36, 22%, 86%);">
+  
+  <!-- Guest navigation -->
+<ol id="sidebar-nav-box" class="sidebar-nav-height">
+  <li class="sidebar-item-box"> <img class="sidebar-icon-size"  src="assets/images/icon-bed.svg"> Your stay</li>
+  <li class="sidebar-item-box"> <img class="sidebar-icon-size"  src="assets/images/icon-house.svg"> The house</li>
+  <li class="sidebar-item-box"> <img class="sidebar-icon-size"  src="assets/images/icon-pin.svg"> Around town</li>
+  <li class="sidebar-item-box"> <img class="sidebar-icon-size"  src="assets/images/icon-breakfast-outline.svg">Breakfast</li>
+  <li class="sidebar-item-box"> <img class="sidebar-icon-size"  src="assets/images/icon-mail.svg">Messages</li>
+</ol>
+
+  <!-- Local weather -->
+  <div id="weather-box"> 
+    <div class="circle"> </div>
+    <p> TODAY IN CASSIS</p>
+    <p class="bold"> 27° </p>
+    <p> Sunny · light breeze</p>
+  </div>
+
+  <hr style="border:solid 1px hsl(36, 22%, 86%);">
+
+  <footer id="sidebar-footer-box"> 
+    <p> Est. 1987</p> 
+    <p> Maison Soleil · 12 Rue des Oliviers · Cassis</p>
+    <p> © 2026 Maison Soleil</p>
+  </footer>
+  
+    </div>
+  <!-- Sidebar ends -->
+
+  <!-- Main content starts -->
+  <div id="main-box"> 
+
+
+  
+  <div id="main-header"> 
+    <div>
+      <p style="font-family: DMMono-Regular;"> BOOKING · CONFIRMED </p>
+      <h1 id="main-header-text">Bienvenue, <span class="italics">Lucia.</span></h1> 
+    </div>
+    <div class="buttons"> 
+    <button class="print-btn">Print receipt</button>
+    <button class="add-cal-btn">Add to calendar</button>
+    </div>
+ </div>
+
+ <!-- Booking cards start -->
+
+  <!-- Receipt card -->
+
+<div id="booking-card-container"> 
+  <div class="booking-card-box-receipt"> 
+    <div class="booking-card-header-receipt">
+      <div> 
+      <p>Receipt</p>
+      <p class="semi-bold">Your stay</p>
+      </div>
+      <div> 
+      <p>№ MS-2026</p>
+      <p>0421-AH</p>
+      </div>
+    </div>
+    
+    <div class="booking-card-body">
+      <div class="center-align"> 
+      <p>CHECK IN</p>
+      <p class="bold">25 Apr</p>
+      <p>Saturday • 15:00</p>
+      </div>
+      <div class="center-align"> 
+      <p>CHECK IN</p>
+      <p class="bold">29 Apr</p>
+      <p>Wednesday • 11:00</p>
+      </div>
+    </div>
+
+
+    <div class="booking-card-body" style="margin-top:-38px">
+      <div> 
+      <p class="light-bold"> Room · La Garrigue · 4 nights</p>
+      <p class="light-bold">Breakfast · 2 guests</p>
+      <p>Tourist tax</p>
+      </div>
+
+      <div> 
+      <p class="light-bold">€ 620.00</p>
+      <p class="light-bold">€ 96.00</p>
+      <p>€ 14.40</p>
+      </div>
+    </div>
+
+     <div class="booking-card-footer">
+      <div> 
+      <p>  TOTAL PAID</p>
+      <p>PAID · WISE · GBP</p>
+      </div>
+
+      <div> 
+      <p class="bold">€ 730.40</p>
+      <img id="barcode" src="assets/images/icon-barcode.svg">
+      </div>
+    </div>
+  </div>
+
+
+  <div class="booking-card-box-welcome"> 
+    <div class="booking-card-header-welcome">
+      <div style="font-size:0.7rem;"> 
+      <p>WELCOME CARD</p>
+      </div>
+
+      <div> 
+      <img  id="sun" src="assets/images/icon-sun.svg">
+      </div>
+    
+    </div>
+
+    <div class="gap">
+      <div class="booking-card-body2"> 
+         <p class="note-style">A note from your host,</p>
+        <p class="bold-margaux">Margaux.</p>
+        <p style="font-size:1rem; margin-top:-15px;"> We're so glad you're coming. 
+          The shutters will be open, the lemonade cold, 
+          and the cat - Poivre - pretending not to notice you.
+      </p>
+      </div>
+
+      <div class="booking-card-footer2">
+      <div> 
+      <p>ROOM</p>
+      <p>La Garrigue</p>
+      </div>
+    </div> 
+  </div>
+      
+</div>
+  
+  </div>
+ 
+  <!-- Booking cards end -->
+
+
+  <!-- Guest info row starts -->
+
+  <!-- Arrival -->
+  <nav id="main-footer"> 
+    <div class="square-box"> 
+      <div id="square-box-head1"> 
+        <div class="img-container"> 
+          <div class="img-border"> 
+          <img src="assets/images/icon-key.svg">
+        </div>
+          <p> ARRIVAL </p>
+        </div>
+          <p>01</p>
+      </div>
+
+      <div id="square-box-body"> 
+        <p class="bold">Check in 15:00</p>
+        <p>Sat 25 April</p>
+      </div>
+
+        <div id="square-box-footer"> 
+        <p>Ring the brass bell by the blue door. 
+          If we're at the market, 
+          the key is in the terracotta pot by the olive tree</p>
+        </div>
+    </div>
+
+
+    <div class="square-box"> 
+      <div id="square-box-head2"> 
+        <div class="img-container"> 
+          <div class="img-border" style="background:hsl(230, 49%, 56%)"> 
+          <img src="assets/images/icon-wifi.svg">
+        </div>
+        <p> WIFI </p>
+        </div>
+        
+        <p>02</p>
+      </div>
+
+      <div id="square-box-body"> 
+        <p class="bold">Le Soleil • Guest</p>
+        <p>Password below</p>
+      </div>
+
+        <div id="square-box-footer"> 
+          <div class="flexbox">
+            <p>NETWORK</p>    
+            <p>Le Soleil • Guest</p> 
+          </div> 
+
+          <div class="flexbox"> 
+            <p>PASSWORD </p> 
+            <p>soleil-2026 
+              <span style=" padding:1.8px; border:solid 0.5px hsl(31, 17%, 75%); border-radius:10px;">COPY</span></p> 
+          </div>
+        </div>
+    </div>
+
+
+    <div class="square-box"> 
+      <div id="square-box-head3"> 
+        <div class="img-container"> 
+          <div class="img-border" style="background:hsl(340, 48%, 52%)"> 
+          <img src="assets/images/icon-breakfast.svg">
+        </div>
+        <p> BREAKFAST </p>
+        </div>
+        
+        <p>03</p>
+      </div>
+
+      <div id="square-box-body"> 
+        <p class="bold">Served 8 - 10:30</p>
+        <p>On the terrace</p>
+      </div>
+
+      <div id="square-box-footer"> 
+        <p>Fresh figs, Marseille honey, pain au levain, and espresso, 
+          Gluten-free option? Leave a note the night before</p>
+        </div>
+     </div>
+  </nav>
+
+</main>
+  
+    
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Anteeny</a>.
+  </footer>
+</body>
+</html>

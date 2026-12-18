@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Gamer sign-up form</title>
+  </head>
+
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    @font-face {
+      font-family: Orbitron;
+      src: url(assets/fonts/orbitron/orbitron-variable.ttf);
+    }
+    body {
+      padding: 40px 30px;
+      background-color: hsl(214 37% 4%);
+      min-width: 200px;
+      color: white;
+      font-family: Orbitron;
+    }
+
+    .center-align {
+      text-align: center;
+    }
+
+    #success-msg-box{
+      padding: 20px 0;
+    }
+
+    .green {
+      color: hsl(77 67% 39%);
+    }
+
+    .light-green{
+      color: hsl(77 90% 59%);
+    }
+
+    button{
+      background-color: hsl(77 90% 59%);
+      width: 70%;
+      padding: 10px;
+    }
+
+    a{
+      text-decoration: none;
+      color: black;
+      font-family: Orbitron;
+      letter-spacing: 0.15rem;
+      font-weight: bold;
+    }
+
+    #text-box2{
+      color: hsla(211, 18%, 68%, 0.545);
+    }
+
+    .left-align{
+      text-align: left;
+    }
+
+    #logo{
+      text-align: start;
+      width: 70%;
+      margin: 0 auto -10px auto;
+
+    }
+  </style>
+
+  <body>
+      <div  id="success-msg-box" class="center-align">
+        <div id="logo"><img src="assets/images/icon-hex-check.svg"></div>
+        <h1> <span class="light-green">//</span> HANDSHAKE COMPLETE</h1>
+        <p id="text-box2"> Operator <span class="green" id="print-name"></span> provisioned. 
+       Your account is ready. </p>
+
+    <button> <a href="/">CONTINUE TO LOG IN </a> </button>
+    </div>
+    
+
+  <script>
+    const Param = new URLSearchParams(window.location.search)
+    const user = Param.get("name")
+
+    if(user){
+      document.getElementById("print-name").textContent = user
+    }
+
+  </script>
+  </body>
+</html>

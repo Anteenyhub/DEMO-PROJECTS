@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link 
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title> Frontend Mentor | Gamer sign-up form </title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <div class="container" id="backdrop">
+      <div id="hero">
+        <nav class="logo-box"><span id="logo"> </span></nav>
+        <nav class="hero-box1"><span class="light-green"> //</span>JOIN THE NEXUS</nav>
+        <nav class="hero-box2">INITIALIZE YOUR NEOCORE IDENTITY</nav>
+        <nav class="hero-box3" text-box>
+          <span class="text-box">
+            <p>OPERATOR ID</p>
+            <p>0/5 READY</p>
+          </span>
+        </nav>
+        <nav class="hero-box4">UNASSIGNED</nav>
+        <nav class="hero-footer-box">
+          <span class="text-box">
+            <p>CALLSIGN</p>
+            <p id="name-status-msg">PENDING</p>
+          </span>
+
+          <span class="text-box">
+            <p>EMAIL</p>
+            <p id="email-status-msg">PENDING</p>
+          </span>
+
+          <span class="text-box">
+            <p>PASSWORD</p>
+            <p id="pass-status-msg">PENDING</p>
+          </span>
+
+          <span class="text-box">
+            <p>CONFIRM</p>
+            <p id="confirm-status-msg">PENDING</p>
+          </span>
+          <span class="text-box">
+            <p >TERMS</p>
+            <p id="terms-status-msg">PENDING</p>
+          </span>
+        </nav>
+      </div>
+
+      <form id="reg-form" action="success.html" method="get">
+        <span class="header-box">
+          <p>NEW OPERATOR</p>
+          <p>ALL FIELDS REQUIRED</p>
+        </span>
+        <div class="question-box">
+          <label class="space-text" for="name">
+            <span class="green-arrow">> </span>CALLSIGN
+          </label>
+          <div class="align-check">
+             <input 
+            type="text"
+            name="name"
+            id="name"
+            placeholder="e.g. Vortex_07"
+          />
+          <img class="green-check" id="name-valid" src="assets/images/icon-tick-20.svg"> 
+          </div>
+          <p class="fine-print-text" id="comment-name">
+            3-20 characters: letters, numbers, _ or -
+          </p>
+        </div>
+
+        <div class="question-box">
+          <label class="space-text" for="email">
+            <span class="green-arrow">> </span> EMAIL
+          </label>
+          <div class="align-check"> 
+          <input type="text" name="email" id="email" />
+          <img class="green-check" id="email-valid" src="assets/images/icon-tick-20.svg">
+          </div>
+          <p id="comment-email"></p>
+        </div>
+
+        <div class="question-box">
+          <label class="space-text" for="password">
+            <span class="green-arrow">> </span> PASSWORD
+          </label>
+          <div class="password-box">
+            <input type="password" name="password" id="password" />
+            <div id="icons">
+              <img class="green-check"  id="pass-valid" src="assets/images/icon-tick-20.svg" />
+              <img id="eye-icon1" src="assets/images/icon-eye.svg" />
+            </div>
+            <div class="comment-box">
+              <p id="pass-comment">Use atleast 8 characters</p>
+              <p id="comment-password"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <label class="space-text">
+            <span class="green-arrow">> </span> CONFIRM PASSWORD
+          </label>
+          <div class="password-box">
+            <input type="password" id="password-check" />
+            <div id="icons">
+              <img class="green-check" id="confirm-valid"  src="assets/images/icon-tick-20.svg" />
+              <img id="eye-icon2" src="assets/images/icon-eye.svg" />
+            </div>
+          </div>
+          <p class="error" id="comment-password-check"></p>
+        </div>
+        <div id="TandP-box">
+          <input type="checkbox" id="checkbox" />
+          <label id="check-box" class="font-size-small">
+            I accept the <a class="green" href="">Terms</a> and
+            <a class="green" href="">Privacy</a> Policy
+          </label>
+          <p  id="comment-checkbox"></p>
+        </div>
+
+        <button type="submit" id="submit">INITIALIZE ACCOUNT</button>
+
+        <div class="center-align">
+          <p class="font-size-small" id="login-sect">
+            Already an Operator? <a class="green" href="">Log in</a>
+          </p>
+        </div>
+      </form>
+    </div>
+
+    <!-- Brand column starts -->
+
+    <!--  -->
+    <script src="index.js"></script>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Anteeny</a>.
+    </footer>
+  </body>
+</html>
